@@ -372,9 +372,9 @@ img {
   inset: 0;
   background: linear-gradient(
     95deg,
-    rgba(10, 12, 16, 0.94) 0%,
-    rgba(10, 12, 16, 0.82) 48%,
-    rgba(10, 12, 16, 0.35) 100%
+    rgba(10, 12, 16, 0.92) 0%,
+    rgba(10, 12, 16, 0.76) 44%,
+    rgba(10, 12, 16, 0.14) 100%
   );
 }
 
@@ -1404,28 +1404,64 @@ input[type="range"] {
   }
 
   .hero {
+    flex-direction: column;
+    align-items: stretch;
     min-height: auto;
-    padding: 36px 0 38px;
+    padding: 0 0 34px;
+  }
+
+  .hero-media {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 250px;
+    overflow: hidden;
+  }
+
+  .hero-img {
+    object-fit: cover;
+    object-position: center center;
   }
 
   .hero-overlay {
     background: linear-gradient(
       180deg,
-      rgba(10, 12, 16, 0.88) 0%,
-      rgba(10, 12, 16, 0.8) 55%,
-      rgba(10, 12, 16, 0.92) 100%
+      rgba(14, 17, 22, 0) 48%,
+      rgba(14, 17, 22, 0.7) 84%,
+      #0e1116 100%
     );
   }
 
+  .hero-content {
+    margin-top: -14px;
+  }
+
+  .hero-badge-row {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .rating-pill,
+  .delivery-pill {
+    font-size: 0.74rem;
+    padding: 5px 10px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+    margin-bottom: 12px;
+  }
+
   .hero-subtitle {
-    font-size: 0.96rem;
-    margin-bottom: 22px;
+    font-size: 0.94rem;
+    margin-bottom: 20px;
   }
 
   .hero-cta-row {
     flex-direction: column;
     gap: 10px;
-    margin-bottom: 26px;
+    margin-bottom: 24px;
   }
 
   .hero-cta-row .btn,
