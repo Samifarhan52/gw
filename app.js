@@ -322,12 +322,14 @@ function openModal(mode, preselectVehicleId) {
 
   modal.hidden = false;
   modal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
 }
 
 function closeModal() {
   const modal = document.getElementById("inquiryModal");
   modal.hidden = true;
   modal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("modal-open");
 }
 
 function bindEvents() {

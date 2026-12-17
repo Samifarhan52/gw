@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e1116" />
   <title>Good Will Motors | Multi-Brand Two-Wheeler Showroom — Adugodi &amp; Ejipura, Bengaluru</title>
   <meta name="description" content="Authorized multi-brand two-wheeler dealership in Adugodi &amp; Ejipura, Bengaluru. Shop Honda, TVS, Hero, Bajaj &amp; Yamaha bikes and scooters with instant EMI, test rides &amp; doorstep delivery." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,7 +52,7 @@
 
       <div class="nav-cta-group">
         <a href="tel:+918951470129" class="btn btn-ghost btn-sm hide-mobile">Call Showroom</a>
-        <button type="button" class="btn btn-primary btn-sm" data-open-modal="test-ride">Book Test Ride</button>
+        <button type="button" class="btn btn-primary btn-sm hide-mobile-xs" data-open-modal="test-ride">Book Test Ride</button>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -488,11 +489,18 @@
     </div>
   </footer>
 
-  <!-- Floating Mobile/Desktop Quick WhatsApp -->
+  <!-- Floating Desktop Quick Quote -->
   <button type="button" class="floating-cta" data-open-modal="quote" aria-label="Get Instant Quote">
     <span class="floating-dot"></span>
     Get On-Road Price
   </button>
+
+  <!-- Sticky Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar" role="region" aria-label="Quick Contact Actions">
+    <a href="tel:+918951470129" class="mbb-btn mbb-call">Call Now</a>
+    <a href="https://wa.me/918951470129?text=Hi%20Good%20Will%20Motors%2C%20I%20would%20like%20to%20check%20two-wheeler%20availability%20and%20on-road%20price." target="_blank" rel="noopener" class="mbb-btn mbb-wa">WhatsApp</a>
+    <button type="button" class="mbb-btn mbb-ride" data-open-modal="test-ride">Test Ride</button>
+  </div>
 
   <!-- Inquiry / Test Ride Modal -->
   <div class="modal-backdrop" id="inquiryModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
